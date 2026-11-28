@@ -28,7 +28,7 @@
         "pre-commit-lint"
     ],
     "devDependencies": {
-        "@changesets/cli": "^2.28.1",
+        "@changesets/cli": "^2.31.1",
         "@types/node": "^22.14.0",
         "eslint": "^9.22.0",
         "eslint-plugin-prettier": "^5.2.6",
